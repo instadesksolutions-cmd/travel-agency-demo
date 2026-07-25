@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderLuxe Travels | Premium Tour Operators</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-offers">
+                <i class="fa-solid fa-plane-departure"></i> <span>Special Honeymoon Packages - Flat 15% Off. Book Now!</span>
+            </div>
+            <div class="top-contact">
+                <span><i class="fa-brands fa-whatsapp"></i> <strong>9920048859</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-earth-americas"></i> Wander<span>Luxe</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Tour Packages</a></li>
+                <li><a href="#about">Why Us</a></li>
+                <li><a href="#plan-trip">Plan My Trip</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#plan-trip" class="btn btn-orange">Enquire Now</a>
+                <button class="mobile-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-subtitle">Discover The World</span>
+            <h1>Explore Beyond Your <br>Wildest Dreams.</h1>
+            <p>From secluded tropical beaches to majestic mountain peaks, we curate unforgettable, luxury travel experiences tailored just for you.</p>
+            
+            <div class="trip-search-box">
+                <div class="search-field">
+                    <label>Where To?</label>
+                    <div class="input-wrap">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <input type="text" placeholder="Bali, Maldives, Paris...">
+                    </div>
+                </div>
+                <div class="search-field">
+                    <label>When?</label>
+                    <div class="input-wrap">
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <input type="date">
+                    </div>
+                </div>
+                <div class="search-field">
+                    <label>Travel Type</label>
+                    <div class="input-wrap">
+                        <i class="fa-solid fa-compass"></i>
+                        <select>
+                            <option>Honeymoon</option>
+                            <option>Family Vacation</option>
+                            <option>Adventure Trip</option>
+                            <option>Corporate Retreat</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="search-field btn-wrap">
+                    <button class="btn btn-orange btn-search"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="destinations">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle-small">Top Rated</span>
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-desc">Explore the most breathtaking locations around the globe. Your next adventure awaits.</p>
+            </div>
+            
+            <div class="destinations-grid">
+                <div class="dest-card tall">
+                    <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=800&q=80" alt="Maldives">
+                    <div class="dest-overlay">
+                        <h3>The Maldives</h3>
+                        <p>15+ Premium Packages</p>
+                    </div>
+                </div>
+                <div class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80" alt="Paris">
+                    <div class="dest-overlay">
+                        <h3>Paris, France</h3>
+                        <p>Romantic Escapes</p>
+                    </div>
+                </div>
+                <div class="dest-card">
+                    <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80" alt="Thailand">
+                    <div class="dest-overlay">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Tropical Retreats</p>
+                    </div>
+                </div>
+                <div class="dest-card wide">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80" alt="Dubai">
+                    <div class="dest-overlay">
+                        <h3>Dubai, UAE</h3>
+                        <p>Luxury & Adventure combined</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light" id="packages">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle-small">Handpicked Tours</span>
+                <h2 class="section-title">Exclusive Holiday Packages</h2>
+            </div>
+
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="pkg-img">
+                        <img src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=800&q=80" alt="Maldives Trip">
+                        <span class="pkg-badge">Best Seller</span>
+                    </div>
+                    <div class="pkg-content">
+                        <div class="pkg-header">
+                            <h3>Magical Maldives Retreat</h3>
+                            <span class="duration"><i class="fa-regular fa-clock"></i> 5 Days / 4 Nights</span>
+                        </div>
+                        <p class="pkg-desc">Experience crystal clear waters, overwater luxury villas, and romantic sunset cruises.</p>
+                        <div class="pkg-amenities">
+                            <span title="Flights"><i class="fa-solid fa-plane"></i></span>
+                            <span title="Luxury Hotel"><i class="fa-solid fa-hotel"></i></span>
+                            <span title="Meals"><i class="fa-solid fa-utensils"></i></span>
+                            <span title="Sightseeing"><i class="fa-solid fa-camera"></i></span>
+                        </div>
+                        <div class="pkg-footer">
+                            <div class="price">Starts at <br><strong>₹65,000</strong> <span>/person</span></div>
+                            <a href="#plan-trip" class="btn btn-outline-blue">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="pkg-img">
+                        <img src="https://images.unsplash.com/photo-1504214208698-ea1916a2195a?auto=format&fit=crop&w=800&q=80" alt="Bali Trip">
+                        <span class="pkg-badge discount">-15% Off</span>
+                    </div>
+                    <div class="pkg-content">
+                        <div class="pkg-header">
+                            <h3>Bali Adventure & Culture</h3>
+                            <span class="duration"><i class="fa-regular fa-clock"></i> 7 Days / 6 Nights</span>
+                        </div>
+                        <p class="pkg-desc">Explore ancient temples, lush rice terraces, and vibrant beaches in the heart of Indonesia.</p>
+                        <div class="pkg-amenities">
+                            <span title="Flights"><i class="fa-solid fa-plane"></i></span>
+                            <span title="Resort"><i class="fa-solid fa-hotel"></i></span>
+                            <span title="Meals"><i class="fa-solid fa-utensils"></i></span>
+                            <span title="Transfers"><i class="fa-solid fa-car"></i></span>
+                        </div>
+                        <div class="pkg-footer">
+                            <div class="price">Starts at <br><strong>₹45,500</strong> <span>/person</span></div>
+                            <a href="#plan-trip" class="btn btn-outline-blue">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="pkg-img">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80" alt="Swiss Trip">
+                    </div>
+                    <div class="pkg-content">
+                        <div class="pkg-header">
+                            <h3>Swiss Alps Wonderland</h3>
+                            <span class="duration"><i class="fa-regular fa-clock"></i> 8 Days / 7 Nights</span>
+                        </div>
+                        <p class="pkg-desc">A premium European escape featuring scenic train rides, snow-capped mountains, and luxury stays.</p>
+                        <div class="pkg-amenities">
+                            <span title="Flights"><i class="fa-solid fa-plane"></i></span>
+                            <span title="Premium Hotel"><i class="fa-solid fa-hotel"></i></span>
+                            <span title="Visa Assist"><i class="fa-solid fa-passport"></i></span>
+                            <span title="Sightseeing"><i class="fa-solid fa-camera"></i></span>
+                        </div>
+                        <div class="pkg-footer">
+                            <div class="price">Starts at <br><strong>₹1,25,000</strong> <span>/person</span></div>
+                            <a href="#plan-trip" class="btn btn-outline-blue">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="container about-grid">
+            <div class="about-img-group">
+                <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=600&q=80" alt="Travel Plane" class="img-1">
+                <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=400&q=80" alt="Traveler" class="img-2">
+                <div class="experience-badge">
+                    <h3>10+</h3>
+                    <p>Years of <br>Memories</p>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle-small">The WanderLuxe Promise</span>
+                <h2 class="section-title">We Don't Just Plan Trips. We Create Memories.</h2>
+                <p>Planning a vacation should be as relaxing as the vacation itself. Our travel experts handle every single detail—from visa processing to itinerary planning—ensuring a seamless, stress-free holiday.</p>
+                
+                <ul class="why-us-list">
+                    <li>
+                        <div class="icon-box"><i class="fa-solid fa-tags"></i></div>
+                        <div>
+                            <h4>Best Price Guarantee</h4>
+                            <p>Direct tie-ups with global hotels and airlines ensure you get the most premium experience at unbeatable rates.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon-box"><i class="fa-solid fa-user-shield"></i></div>
+                        <div>
+                            <h4>24/7 On-Trip Assistance</h4>
+                            <p>Our dedicated support team is always available via WhatsApp or call throughout your journey.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon-box"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <div>
+                            <h4>100% Custom Itineraries</h4>
+                            <p>Your holiday, your rules. We customize every package according to your pace and preferences.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section trip-planner" id="plan-trip">
+        <div class="container planner-grid">
+            <div class="planner-text">
+                <h2 class="text-white" style="font-family: var(--font-heading); font-size: 38px;">Ready To Pack Your Bags?</h2>
+                <p class="text-white" style="margin: 20px 0; opacity: 0.9;">Tell us your dream destination, and our travel architects will craft the perfect itinerary for you. Let's make it happen!</p>
+                
+                <div class="contact-box mt-30">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div>
+                        <h4>Prefer to chat?</h4>
+                        <p>Message us directly for instant quotes.</p>
+                        <a href="https://wa.me/919920048859?text=Hi,%20I%20want%20a%20custom%20holiday%20package!" target="_blank" class="text-gold">WhatsApp 9920048859 <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-wrapper">
+                <h3>Custom Trip Planner</h3>
+                <form onsubmit="event.preventDefault(); alert('Request Received! Our travel expert will call you shortly with the best quotes.');">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Mobile Number</label>
+                            <input type="tel" placeholder="WhatsApp number" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Dream Destination</label>
+                            <input type="text" placeholder="E.g., Switzerland, Dubai, Goa..." required>
+                        </div>
+                        <div class="form-group">
+                            <label>No. of Travelers</label>
+                            <select required>
+                                <option value="">Select Guests</option>
+                                <option>Couple (2)</option>
+                                <option>Family (3-5)</option>
+                                <option>Group (6+)</option>
+                                <option>Solo (1)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Expected Travel Month</label>
+                            <input type="month" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Budget per person</label>
+                            <select>
+                                <option>Under ₹30,000</option>
+                                <option>₹30,000 - ₹60,000</option>
+                                <option>₹60,000 - ₹1,00,000</option>
+                                <option>Luxury (₹1,00,000+)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Any Special Requests?</label>
+                        <textarea rows="2" placeholder="E.g., Anniversary surprise, pure veg food, wheelchair assistance..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-orange btn-block"><i class="fa-solid fa-paper-plane"></i> Get Free Quote</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo text-white">
+                    <i class="fa-solid fa-earth-americas"></i> Wander<span>Luxe</span>
+                </a>
+                <p class="mt-20">Your ultimate travel partner for luxury vacations, seamless planning, and global adventures.</p>
+                <div class="social-links mt-20">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Popular Tours</h4>
+                <ul>
+                    <li><a href="#">Maldives Honeymoon</a></li>
+                    <li><a href="#">Dubai Luxury</a></li>
+                    <li><a href="#">Europe Backpacking</a></li>
+                    <li><a href="#">Bali Retreats</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p><i class="fa-solid fa-phone"></i> 9920048859</p>
+                <p><i class="fa-brands fa-whatsapp"></i> 9920048859</p>
+                <p><i class="fa-solid fa-envelope"></i> bookings@wanderluxetravels.com</p>
+                <p><i class="fa-solid fa-clock"></i> 24/7 Travel Assistance</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 WanderLuxe Travels. All Rights Reserved. Built by QwickDesk Solutions.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919920048859?text=Hi,%20I%20want%20to%20book%20a%20holiday%20package!" class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+  </html>
+  
